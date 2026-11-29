@@ -980,6 +980,16 @@ name = "Endless Night"
 traits = ["offer", "hw26"]
 enchantments = ["damage_absorption"]
 
+[ARMOR_NF26_WHITE_OMEN]
+name = "White Omen"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["damage_return"]
+
+[ARMOR_NF26_DEFIANCE_OF_STEEL]
+name = "The Defiance of Steel"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["overheat"]
+
 [ARMOR_BP_S5_TIME_SHIFTER]
 name = "Biting Frost"
 traits = [

@@ -1124,6 +1124,21 @@ name = "Last Coven"
 traits = ["offer", "hw26"]
 enchantments = ["magic_recharge"]
 
+[HELM_NF26_EYE_OF_THE_ENDLESS_NIGHT]
+name = "Eye of the Endless Night"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["shielding"]
+
+[HELM_NF26_UNBROKEN]
+name = "Unbroken"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["frenzy"]
+
+[HELM_NF26_THORNS_OF_GRANDEUR]
+name = "Thorns of Grandeur"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["damage_absorption"]
+
 [HELM_BP_S5_TIME_SHIFTER]
 name = "Stonecold"
 traits = [

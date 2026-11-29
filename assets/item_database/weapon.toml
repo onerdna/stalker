@@ -1475,6 +1475,16 @@ name = "Pestilence and Doom"
 traits = ["offer", "hw26"]
 enchantments = ["overheat"]
 
+[WEAPON_NF26_NAGINATA_ETERNAL_FROST]
+name = "Eternal Frost"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["weakness"]
+
+[WEAPON_NF26_RESTLESS_SOULS]
+name = "Restless Souls"
+traits = ["nekki_fest_26", "offer"]
+enchantments = ["frenzy"]
+
 [WEAPON_1_HW19_SET]
 name = "Winged Darkness` Claws"
 description = "Claws of Winged Darkness is a Halloween 2019 special weapon in Shadow Fight 2. It was obtainable during Halloween 2019 update, as a possible reward by purchasing the Chest of Nightmare. In order to purchase the chest, players needed 350 Raven tokens or 149 gems. Raven coins could be obtained by defeating the witch sisters, the Halloween 2019 special raid-bosses. The scythe came enchanted with the Magic Recharge enchantment."
